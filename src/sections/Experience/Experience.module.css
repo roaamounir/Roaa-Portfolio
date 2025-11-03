@@ -1,0 +1,140 @@
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.experienceSection {
+  padding: 100px 8%;
+  background-color: var(--bg-primary);
+  color: var(--text-light);
+  text-align: center;
+  position: relative;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  margin-bottom: 70px;
+}
+
+
+
+/* Timeline layout */
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.timeline::after {
+  content: "";
+  position: absolute;
+  width: 3px;
+  background-color: var(--accent);
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0.3;
+}
+
+.card {
+  padding: 20px 40px;
+  position: relative;
+  width: 50%;
+  animation: fadeInUp 1s ease forwards;
+}
+
+.left {
+  left: 0;
+  text-align: right;
+}
+
+.right {
+  left: 50%;
+  text-align: left;
+}
+
+.icon {
+  background: var(--accent);
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  position: absolute;
+  top: 25px;
+  right: -20px;
+  z-index: 10;
+  box-shadow: 0 0 12px var(--accent);
+}
+
+.right .icon {
+  left: -20px;
+  right: auto;
+}
+
+.details {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.details:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  border-color: var(--accent);
+}
+
+.details h3 {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  margin-bottom: 6px;
+}
+
+.duration {
+  font-size: 0.95rem;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 10px;
+}
+
+.details p {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .timeline::after {
+    left: 20px;
+  }
+
+  .card {
+    width: 100%;
+    padding-left: 60px;
+    text-align: left;
+  }
+
+  .icon {
+    left: 0;
+    right: auto;
+  }
+
+  .left,
+  .right {
+    left: 0;
+    text-align: left;
+  }
+}

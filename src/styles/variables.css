@@ -1,0 +1,19 @@
+body {
+  background-color: #030404;
+}
+
+:root {
+  --bg-primary: #030404;
+  --bg-secondary: #1d1f21;
+
+  --accent: #07201d; 
+  --accent-light: #0f2823; 
+
+  --text-light: #e0e0e0;
+  --text-muted: #a0a0a0; 
+
+  --shadow-soft: 0 4px 20px rgba(7, 32, 29, 0.4);
+  --radius-md: 8px;
+  --font-heading: "Cinzel", serif;
+  --font-body: "Karla", sans-serif;
+}
